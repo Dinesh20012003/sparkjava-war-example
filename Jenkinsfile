@@ -14,7 +14,7 @@ pipeline{
                 scannerHome = tool 'sonarqube scanner install'
             }
             steps{
-                withsSonarQubeEnv('dinu'){
+                withSonarQubeEnv('dinu'){
                     sh "${scannerHome}/bin/sonar-scanner"
                 }
             }
